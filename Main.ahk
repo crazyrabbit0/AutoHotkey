@@ -8,13 +8,8 @@
 
 ;############################## Taskbar ##############################
 
-    ; Tray icon is added at load, before this runs; re-add it once the logon taskbar is ready
-    if WinWait("ahk_class Shell_TrayWnd", , 60)
-    {
-        Sleep 3000
-        A_IconHidden := true
-        A_IconHidden := false
-    }
+    ; Elevated scripts don't get Explorer's TaskbarCreated (UIPI), so AHK never re-adds the tray icon at logon
+    DllCall("ChangeWindowMessageFilterEx", "Ptr", A_ScriptHwnd, "UInt", DllCall("RegisterWindowMessage", "Str", "TaskbarCreated", "UInt"), "UInt", 1, "Ptr", 0)
 
 ;############################## Includes ##############################
 
