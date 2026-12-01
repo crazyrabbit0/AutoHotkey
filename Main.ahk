@@ -8,8 +8,19 @@
 
 ;############################## Taskbar ##############################
 
-    ; Elevated scripts don't get Explorer's TaskbarCreated (UIPI), so AHK never re-adds the tray icon at logon
-    DllCall("ChangeWindowMessageFilterEx", "Ptr", A_ScriptHwnd, "UInt", DllCall("RegisterWindowMessage", "Str", "TaskbarCreated", "UInt"), "UInt", 1, "Ptr", 0)
+    ; At logon the tray can drop the icon while loading; re-add it whenever the shell no longer knows it
+    SetTimer(ensure_tray_icon, 2000)
+
+    ensure_tray_icon()
+    {
+        nii := Buffer(40, 0), rect := Buffer(16)
+        NumPut("UInt", 40, nii, 0), NumPut("Ptr", A_ScriptHwnd, nii, 8), NumPut("UInt", 1028, nii, 16)
+        if DllCall("shell32\Shell_NotifyIconGetRect", "Ptr", nii, "Ptr", rect) != 0
+        {
+            A_IconHidden := true
+            A_IconHidden := false
+        }
+    }
 
 ;############################## Includes ##############################
 
