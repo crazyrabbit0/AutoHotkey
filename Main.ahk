@@ -28,7 +28,8 @@
     #Include "Multimedia.ahk"
     ;#Include "Headphones.ahk"
     ;#Include "Mouse Volume.ahk"
-    #Include "Text Case.ahk"
+    #Include "AltGr Symbols.ahk"
+    ;#Include "Text Case.ahk"
     #Include "Prevent Idle.ahk"
 
 ;############################## Execute ##############################

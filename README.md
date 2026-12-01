@@ -14,7 +14,7 @@ To start with Windows, put a shortcut to `Main.ahk` in `shell:startup`.
 
 | Script | What it does |
 |---|---|
-| `Main.ahk` | Entry point: runs as administrator, includes `Multimedia`, `Text Case` and `Prevent Idle`, and adds reload/pause/suspend hotkeys plus a few shortcuts. |
+| `Main.ahk` | Entry point: runs as administrator, includes `Multimedia`, `AltGr Symbols` and `Prevent Idle` plus reload/pause/suspend hotkeys and a few shortcuts. |
 | `Main - Fatsoula.ahk` | A lighter entry point for another PC: `Multimedia` and `Mouse Volume` only. |
 | `Multimedia.ahk` | Media keys and `Ctrl+Alt+Shift` arrows control the window under the mouse, with per-app handling for YouTube, Stremio and PotPlayer. |
 | `Custom Volume.ahk` | Replaces the Windows volume flyout with a large on-screen percentage. |
@@ -22,6 +22,7 @@ To start with Windows, put a shortcut to `Main.ahk` in `shell:startup`.
 | `Headphones.ahk` | Starts Audio Repeater when Bluetooth headphones connect and keeps their volume in step with a virtual cable. |
 | `Brightness.ahk` | `set_brightness()` helper that sets the display brightness through WMI. |
 | `Text Case.ahk` | `Ctrl+Alt+1/2/3` converts the selected text to Title, lower or UPPER case. |
+| `AltGr Symbols.ahk` | `AltGr` (`RAlt` or `Ctrl+Alt`) types `²³£§¶¤¦°±½€®¥«»¬©` on the US keyboard plus `¹×÷¼¾≤≥≠≈∞µ™¢–—…·•✓✗←→↑↓` across layouts. |
 | `Prevent Idle.ahk` | `prevent_idle()` keeps the PC awake during chosen days and hours. |
 | `Run as Administrator.ahk` | Include it to relaunch the including script elevated. |
 | `Games/Darksiders III.ahk` | Numpad `.` toggles an auto-repeating side mouse button. |

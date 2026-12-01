@@ -4,7 +4,7 @@ Personal AutoHotkey **v2** scripts for Windows, public on GitHub (`crazyrabbit0/
 
 ## Layout
 
-- Root: `Main.ahk` (daily entry point) and reusable modules it `#Include`s (`Multimedia`, `Text Case`, `Prevent Idle`, `Run as Administrator`, `Custom Volume`, ...). `Main - Fatsoula.ahk` is a second entry point for another PC.
+- Root: `Main.ahk` (daily entry point) and reusable modules it `#Include`s (`Multimedia`, `AltGr Symbols`, `Prevent Idle`, `Run as Administrator`, `Custom Volume`, ...). `Main - Fatsoula.ahk` is a second entry point for another PC.
 - `Games/`: per-game remaps scoped with `#HotIf WinActive("ahk_exe ...")`.
 - `System/`: standalone diagnostics, plus third-party `ScriptGuard1.ahk` (TAC109; leave it unmodified).
 - `Patches/`: Ahk2Exe packer/runner kept for reference; their `#Include` paths assume a different layout, so `/Validate` fails on them by design.
