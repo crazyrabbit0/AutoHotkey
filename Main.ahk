@@ -29,7 +29,7 @@
     ;#Include "Headphones.ahk"
     ;#Include "Mouse Volume.ahk"
     #Include "AltGr Symbols.ahk"
-    ;#Include "Text Case.ahk"
+    #Include "Numpad Hotkeys.ahk"
     #Include "Prevent Idle.ahk"
 
 ;############################## Execute ##############################
